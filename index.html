@@ -1,0 +1,843 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Casa do Alto Falante — Eletrônicos e Peças Técnicas | Shopping Camelão São José</title>
+  <meta name="description" content="Há 31 anos no Shopping Camelão São José, a Casa do Alto Falante oferece cabos, fontes, conectores, adaptadores, áudio, armazenamento e pilhas com atendimento técnico consultivo. Rua Wanderlei Júnior, 256, Lojas 133 a 136, Campinas, São José - SC." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://casadoaltofalantesc.com.br/" />
+
+  <!-- Open Graph / GEO -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Casa do Alto Falante — Eletrônicos e Compatibilidade Técnica em São José, SC" />
+  <meta property="og:description" content="31 anos no Shopping Camelão São José (Lojas 133 a 136). Atendimento técnico consultivo para fontes, cabos, conectores, adaptadores e eletrônicos." />
+
+  <!-- Dados Estruturados para SEO Local e GEO (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ElectronicsStore",
+    "name": "Casa do Alto Falante",
+    "description": "Há 31 anos no mesmo endereço no Shopping Camelão São José, a Casa do Alto Falante atua com venda direta de eletrônicos e peças técnicas com atendimento técnico consultivo focado em compatibilidade exata. Não realizamos assistência técnica ou instalação.",
+    "telephone": "+55-48-99806-5653",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "R. Wanderlei Júnior, 256 - Loja 133, 134, 135 e 136",
+      "addressLocality": "São José",
+      "addressRegion": "SC",
+      "postalCode": "88101-010",
+      "addressCountry": "BR"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "São José" },
+      { "@type": "City", "name": "Florianópolis" },
+      { "@type": "City", "name": "Palhoça" },
+      { "@type": "City", "name": "Biguaçu" }
+    ],
+    "knowsAbout": [
+      "Fontes de alimentação",
+      "Cabos específicos",
+      "Conectores e adaptadores",
+      "Som ambiente e áudio",
+      "SSDs e cartões de memória",
+      "Pilhas e baterias",
+      "Câmeras Wi-Fi"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+55-48-99806-5653",
+      "contactType": "customer service",
+      "availableLanguage": "Portuguese"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #f6f5f2;
+      --surface: #ffffff;
+      --surface-subtle: #efede8;
+      --ink: #18181b;
+      --muted: #52525b;
+      --brand: #e85d04;
+      --brand-dark: #c2410c;
+      --brand-soft: #fff7ed;
+      --whatsapp: #15803d;
+      --whatsapp-hover: #166534;
+      --border: #e4e4e7;
+      --radius: 12px;
+      --shadow: 0 12px 28px -10px rgba(24, 24, 27, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 78px;
+      gap: 20px;
+    }
+
+    .brand-logo-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo-img {
+      height: 48px;
+      width: auto;
+      max-width: 180px;
+      object-fit: contain;
+      border-radius: 8px;
+      display: block;
+    }
+
+    .brand-fallback {
+      display: none;
+      align-items: center;
+      gap: 10px;
+      background: var(--brand);
+      color: #ffffff;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-context {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-context strong {
+      font-size: 0.92rem;
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .brand-context span {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--brand-dark);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 9px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn-brand {
+      background: var(--brand);
+      color: #ffffff;
+    }
+
+    .btn-brand:hover {
+      background: var(--brand-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: #ffffff;
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--whatsapp-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      background: var(--surface-subtle);
+      border-color: #d4d4d8;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 58px 0 52px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--brand-soft);
+      color: var(--brand-dark);
+      border: 1px solid #fed7aa;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: clamp(1.95rem, 3.6vw, 2.75rem);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+      margin-bottom: 16px;
+    }
+
+    h1 span {
+      color: var(--brand);
+    }
+
+    .hero p {
+      font-size: 1.04rem;
+      color: var(--muted);
+      margin-bottom: 26px;
+      max-width: 620px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .metric span {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .side-panel {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .side-panel h2 {
+      font-size: 1.12rem;
+      color: var(--ink);
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--brand);
+      display: inline-block;
+    }
+
+    .check-list {
+      list-style: none;
+      display: grid;
+      gap: 11px;
+      font-size: 0.94rem;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .check-list li {
+      position: relative;
+      padding-left: 22px;
+    }
+
+    .check-list li::before {
+      content: "•";
+      position: absolute;
+      left: 4px;
+      color: var(--brand);
+      font-weight: 900;
+      font-size: 1.15rem;
+      line-height: 1.3;
+    }
+
+    .scope-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--brand);
+      padding: 13px 15px;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      color: var(--ink);
+    }
+
+    /* Sections */
+    section {
+      padding: 68px 0;
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 36px;
+    }
+
+    .section-head .tag {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--brand-dark);
+      margin-bottom: 6px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.55rem, 2.7vw, 2.1rem);
+      color: var(--ink);
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .card:hover {
+      border-color: #fdba74;
+      transform: translateY(-2px);
+    }
+
+    .card h3 {
+      font-size: 1.04rem;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .bg-surface {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* Contact & Map */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .form-card, .map-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .form-card {
+      padding: 28px;
+    }
+
+    .field {
+      margin-bottom: 16px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 9px;
+      border: 1px solid #d4d4d8;
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--ink);
+      background: var(--surface);
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: 2px solid var(--brand);
+      border-color: var(--brand);
+    }
+
+    textarea {
+      min-height: 98px;
+      resize: vertical;
+    }
+
+    .map-info {
+      padding: 24px 26px;
+    }
+
+    .map-info h3 {
+      font-size: 1.15rem;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+
+    .nap-list {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 290px;
+      border: 0;
+      display: block;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--ink);
+      color: #e4e4e7;
+      padding: 38px 0;
+      font-size: 0.9rem;
+    }
+
+    .footer-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .footer-logo {
+      height: 40px;
+      width: auto;
+      border-radius: 6px;
+      background: var(--brand);
+      padding: 4px 8px;
+    }
+
+    .footer-muted {
+      color: #a1a1aa;
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid,
+      .contact-grid,
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+
+      .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .nav-links,
+      .brand-context {
+        display: none;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .grid-4,
+      .metrics {
+        grid-template-columns: 1fr;
+      }
+
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-wrap">
+      <a href="#topo" class="brand-logo-link" aria-label="Casa do Alto Falante - Início">
+        <img
+          src="img/logo.png"
+          alt="Logotipo Casa do Alto Falante"
+          class="brand-logo-img"
+          onerror="this.style.display='none'; document.getElementById('headerFallbackLogo').style.display='inline-flex';"
+        />
+        <span id="headerFallbackLogo" class="brand-fallback">CASA DO ALTO FALANTE</span>
+        <div class="brand-context">
+          <strong>Shopping Camelão São José</strong>
+          <span>Lojas 133 a 136 · Campinas</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#linhas">Linhas de Produtos</a>
+        <a href="#diferenciais">Segurança e Atendimento</a>
+        <a href="#contato">Como chegar</a>
+      </nav>
+
+      <a
+        href="https://wa.me/5548998065653?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Casa%20do%20Alto%20Falante%20e%20gostaria%20de%20consultar%20a%20disponibilidade%20de%20uma%20pe%C3%A7a%20ou%20acess%C3%B3rio."
+        target="_blank"
+        rel="noopener"
+        class="btn btn-whatsapp"
+      >
+        WhatsApp 
+      </a>
+    </div>
+  </header>
+
+  <main id="topo">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">31 anos no Shopping Camelão São José</span>
+          <h1>Eletrônicos e acessórios com <span>compatibilidade verificada</span>.</h1>
+          <p>
+            Na <strong>Casa do Alto Falante</strong>, você fala diretamente com quem entende do assunto para identificar o cabo, fonte, conector, adaptador ou componente certo. Consulte a disponibilidade atual antes de se deslocar até a loja.
+          </p>
+          <div class="hero-actions">
+            <a href="#contato" class="btn btn-brand">Consultar Peça no WhatsApp</a>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=R.+Wanderlei+J%C3%BAnior,+256+-+Campinas,+S%C3%A3o+Jos%C3%A9+-+SC,+88101-010"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-outline"
+            >
+              Traçar Rota no Google Maps
+            </a>
+          </div>
+
+       
+          </div>
+        </div>
+
+        <aside class="side-panel" aria-label="Resumo do atendimento">
+          <h2>Como Funciona o Atendimento</h2>
+          <ul class="check-list">
+            <li>Orientação técnica no balcão para evitar compras erradas</li>
+            <li>Linhas contínuas de cabos, fontes, conectores, áudio e energia</li>
+            <li>Localização acessível em Campinas, São José - SC</li>
+            <li>Confirmação prévia de disponibilidade pelo WhatsApp</li>
+          </ul>
+          <div class="scope-box">
+            <strong>Escopo exclusivo:</strong> Venda direta de produtos eletrônicos e acessórios. <strong>Não realizamos assistência técnica, consertos ou instalações.</strong>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="linhas">
+      <div class="container">
+        <div class="section-head">
+          <span class="tag">Catálogo contínuo</span>
+          <h2>Linhas de Produtos e Componentes</h2>
+          <p>
+            Trabalhamos com categorias permanentes de eletrônicos e acessórios. Consulte a disponibilidade da peça que você procura.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card">
+            <h3>Fontes e Carregadores</h3>
+            <p>Fontes de alimentação, carregadores, carregador portátil ( powerbank ), auxiliar de partida, entre outros.</p>
+          </article>
+          <article class="card">
+            <h3>Cabos Especiais</h3>
+            <p>Cabos para dados, áudio, vídeo e conexões específicas de equipamentos e periféricos.</p>
+          </article>
+          <article class="card">
+            <h3>Conectores e Adaptadores</h3>
+            <p>Adaptadores e conectores para conversão de portas, padrões e interfaces.</p>
+          </article>
+          <article class="card">
+            <h3>Áudio </h3>
+            <p>Fones e microfones de lapela, sem fio e com fio, dacs, conversores, headset.</p>
+          </article>
+          <article class="card">
+            <h3>Armazenamento</h3>
+            <p>SSDs, cartões de memória e soluções de armazenamento para uso diário ou profissional.</p>
+          </article>
+          <article class="card">
+            <h3>Pilhas e Baterias</h3>
+            <p>Pilhas e baterias para controles, instrumentos, equipamentos e dispositivos portáteis.</p>
+          </article>
+          <article class="card">
+            <h3>Câmeras e Conectividade</h3>
+            <p>Câmeras Wi-Fi, e tipo Polaroid, Instax e acessórios para celulares, além de itens complementares de conexão.</p>
+          </article>
+          <article class="card">
+            <h3>Consulta Técnica</h3>
+            <p>Informe voltagem, conector ou função no WhatsApp para conferência de compatibilidade.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="diferenciais" class="bg-surface">
+      <div class="container">
+        <div class="section-head">
+          <span class="tag">Confiança e clareza</span>
+          <h2>Segurança em Cada Escolha</h2>
+          <p>
+            31 anos de história no Shopping Camelão São José construídos com transparência, orientação técnica e foco na solução certa.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>Atendimento Consultivo</h3>
+            <p>
+              Auxiliamos na identificação de especificações, encaixes e padrões para que você leve o item adequado ao seu uso.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Histórico de 31 Anos</h3>
+            <p>
+              Endereço consolidado no Shopping Camelão São José, com presença contínua e atendimento direto no balcão.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Comunicação Direta</h3>
+            <p>
+              Confirme disponibilidade pelo WhatsApp antes de sair e conte com clareza sobre o escopo de venda direta da loja.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="container">
+        <div class="section-head">
+          <span class="tag">Contato e localização</span>
+          <h2>Entre em contato pelo WhatsApp ou Veja como chegar</h2>
+          <p>
+            Envie sua consulta pelo formulário para abrir o WhatsApp com os dados prontos ou abra o mapa para traçar sua rota até a loja.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="form-card">
+            <form id="whatsappForm">
+              <div class="field">
+                <label for="nome">Seu nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Ex.: Mariana Silva" required />
+              </div>
+
+              <div class="field">
+                <label for="categoria">Linha ou tipo de peça</label>
+                <select id="categoria" name="categoria" required>
+                  <option value="">Selecione uma linha</option>
+                  <option value="Fontes e Alimentação">Fontes e Alimentação</option>
+                  <option value="Cabos Específicos">Cabos Específicos</option>
+                  <option value="Conectores e Adaptadores">Conectores e Adaptadores</option>
+                  <option value="Áudio e Som Ambiente">Áudio e Som Ambiente</option>
+                  <option value="Armazenamento (SSD / Cartão de Memória)">Armazenamento (SSD / Cartão de Memória)</option>
+                  <option value="Pilhas e Baterias">Pilhas e Baterias</option>
+                  <option value="Câmeras Wi-Fi e Acessórios">Câmeras Wi-Fi e Acessórios</option>
+                  <option value="Outra peça ou acessório">Outra peça ou acessório</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="mensagem">O que você precisa conferir?</label>
+                <textarea id="mensagem" name="mensagem" placeholder="Descreva a peça, conector, voltagem ou dúvida de compatibilidade." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-whatsapp" style="width: 100%;">
+                Enviar para o WhatsApp
+              </button>
+            </form>
+          </div>
+
+          <div class="map-card">
+            <div class="map-info">
+              <h3>Casa do Alto Falante</h3>
+              <ul class="nap-list">
+                <li><strong>Ponto de referência:</strong> Shopping Camelão São José</li>
+                <li><strong>Endereço:</strong> R. Wanderlei Júnior, 256 - Loja 133, 134, 135 e 136 - Campinas, São José - SC, 88101-010</li>
+                <li><strong>Telefone / WhatsApp:</strong> (48) 99806-5653</li>
+                <li><strong>Escopo:</strong> Venda direta (não realizamos assistência técnica ou instalação)</li>
+              </ul>
+              <a
+                href="https://www.google.com/maps/dir/?api=1&destination=R.+Wanderlei+J%C3%BAnior,+256+-+Campinas,+S%C3%A3o+Jos%C3%A9+-+SC,+88101-010"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-brand"
+                style="width: 100%;"
+              >
+                Abrir Rota no Google Maps
+              </a>
+            </div>
+            <iframe
+              class="map-frame"
+              title="Mapa de localização da Casa do Alto Falante em Campinas, São José - SC"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=R.+Wanderlei+J%C3%BAnior,+256+-+Campinas,+S%C3%A3o+Jos%C3%A9+-+SC,+88101-010&output=embed"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-wrap">
+      <div class="footer-brand">
+        <img
+          src="img/logo.png"
+          alt="Casa do Alto Falante"
+          class="footer-logo"
+          onerror="this.style.display='none';"
+        />
+        <div>
+          <strong>Casa do Alto Falante</strong>
+          <div class="footer-muted">R. Wanderlei Júnior, 256 - Loja 133, 134, 135 e 136 - Campinas, São José - SC, 88101-010 · Shopping Camelão São José</div>
+        </div>
+      </div>
+      <div class="footer-muted">
+       CNPJ 11.664.735/0001-36
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const form = document.getElementById("whatsappForm");
+      const phone = "5548998065653";
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        const nome = document.getElementById("nome").value.trim();
+        const categoria = document.getElementById("categoria").value.trim();
+        const mensagem = document.getElementById("mensagem").value.trim();
+
+        const texto =
+          "Olá! Vim pelo site da Casa do Alto Falante (Shopping Camelão São José).\n" +
+          "Nome: " + nome + "\n" +
+          "Linha: " + categoria + "\n" +
+          "Consulta: " + mensagem + "\n" +
+          "Gostaria de verificar a disponibilidade atual e a compatibilidade.";
+
+        const url = "https://wa.me/" + phone + "?text=" + encodeURIComponent(texto);
+        window.open(url, "_blank", "noopener,noreferrer");
+      });
+    })();
+  </script>
+</body>
+</html>
